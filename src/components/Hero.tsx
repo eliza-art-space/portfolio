@@ -54,20 +54,18 @@ export function Hero() {
         </div>
 
         <motion.figure {...fade(0.12)} className="md:col-span-5 md:mt-16">
-          <div className="relative aspect-square overflow-hidden bg-hairline/50">
+          <div className="relative aspect-[3/4] overflow-hidden bg-hairline/50">
             <Image
-              src={asset("/media/eliza-profile.webp")}
-              alt="Eliza Herman seated beside her Hoboken Girl Tern decoy in a gallery"
+              src={asset("/media/eliza-portrait.webp")}
+              alt="Portrait of Eliza Herman"
               fill
               priority
               sizes="(min-width: 768px) 40vw, 100vw"
-              className="object-cover object-[62%_50%]"
+              className="object-cover object-top"
             />
           </div>
           <figcaption className="mt-4 flex items-baseline justify-between gap-6 text-[13px] text-stone">
-            <span>
-              <span className="text-ink">Eliza Herman</span> with the Hoboken Girl Tern decoy
-            </span>
+            <span className="text-ink">Eliza Herman</span>
           </figcaption>
         </motion.figure>
       </div>

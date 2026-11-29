@@ -15,7 +15,7 @@ export const site = {
 export type BioSegment = string | { text: string; href: string };
 
 export const bio: BioSegment[] = [
-  "I'm Eliza Herman, and I'm interested in production design, specifically scenic and lighting design. I have worked on many of my high school's theatre productions in the following roles: deck chief, head of props, set builder, run crew, spotlight operator and light board operator. I have also completed several summer programs that built on my art skills: the UCLA Design Innovation Scenic Summer Institute, the Andrew French Teen Photography Camp, and the Columbia University Pre-College Program in Digital Filmmaking. I have also volunteered as an art designer with ",
+  "I'm Eliza Herman, and I'm interested in production design, specifically scenic and lighting design. I have worked on many of my high school's theatre productions in the following roles: deck chief, head of props, set builder, run crew, spotlight operator and light board operator. I have also completed several summer programs that built on my art skills: Carnegie Mellon University Design & Production Summer Program, UCLA Design Innovation Scenic Summer Institute, the Andrew French Teen Photography Camp, and the Columbia University Pre-College Program in Digital Filmmaking. I have also volunteered as an art designer with ",
   { text: "Our Tern", href: "https://www.ourtern.com" },
   ". For the organization, I designed the Tern Decoy and collaborated with ",
   { text: "Hoboken Girl", href: "https://www.hobokengirl.com" },
