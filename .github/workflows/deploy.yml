@@ -24,12 +24,12 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      # Served at https://eliza-art-space.github.io/portfolio/ -> base path "/portfolio".
-      # When a custom domain is added, set this back to "".
+      # Served at the custom domain https://elizaart.space -> no base path.
+      # (Without a custom domain it would need "/portfolio".)
       # No custom domain yet: set it to "/<repo-name>".
       - run: npm run build
         env:
-          NEXT_PUBLIC_BASE_PATH: "/portfolio"
+          NEXT_PUBLIC_BASE_PATH: ""
       - uses: actions/upload-pages-artifact@v3
         with:
           path: out
