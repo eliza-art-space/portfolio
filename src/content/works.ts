@@ -170,7 +170,7 @@ export const works: Work[] = [
   },
   {
     id: "portrait-study-i",
-    title: "In Circles",
+    title: "Portrait Study II",
     category: "mixed",
     aspect: "4/5",
     images: [img("img-0977", 1080, 1620, "Long-exposure portrait of a woman with a motion-blurred hand")],
@@ -178,7 +178,7 @@ export const works: Work[] = [
   },
   {
     id: "portrait-study-ii",
-    title: "Portrait Study II",
+    title: "In Circles",
     category: "mixed",
     aspect: "1/1",
     images: [img("img-0979", 948, 816, "A figure reflected in a round mirror held among metal studio fixtures")],
