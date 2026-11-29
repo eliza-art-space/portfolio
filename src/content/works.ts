@@ -11,7 +11,7 @@ export const categories: { id: "all" | Category; label: string }[] = [
   { id: "set", label: "Set & Props" },
   { id: "painting", label: "Paintings" },
   { id: "mixed", label: "Mixed Media" },
-  { id: "video", label: "Video" },
+  { id: "video", label: "Lighting Design" },
 ];
 
 export type Aspect = "4/5" | "1/1" | "16/10";
@@ -49,7 +49,8 @@ const img = (name: string, w: number, h: number, alt: string): WorkImage => ({
 export const works: Work[] = [
   {
     id: "chapel-model",
-    title: "Chapel",
+    title: "Pirates of Penzance",
+    medium: "Set Model",
     category: "set",
     aspect: "4/5",
     images: [
@@ -61,6 +62,7 @@ export const works: Work[] = [
   {
     id: "television-shop",
     title: "Television Shop",
+    medium: "Set Model",
     category: "set",
     aspect: "16/10",
     images: [img("img-9403", 4032, 3024, "Set model of a storefront labelled Television Shop, lit in violet and pink")],
@@ -76,7 +78,8 @@ export const works: Work[] = [
   },
   {
     id: "spiral-stair",
-    title: "Spiral Stair",
+    title: "The Angel that Troubled the Waters",
+    medium: "Set Design",
     category: "set",
     aspect: "16/10",
     images: [img("img-6861", 763, 580, "Digital rendering of a tiled tower room with a white staircase rising from a pool of water")],
@@ -84,7 +87,7 @@ export const works: Work[] = [
   },
   {
     id: "deer",
-    title: "Deer",
+    title: "Self-Portrait with Deer",
     category: "painting",
     aspect: "4/5",
     images: [img("deer", 2689, 3770, "Painted portrait of a young man in orange tones holding a fawn")],
@@ -92,8 +95,8 @@ export const works: Work[] = [
   },
   {
     id: "two-deer",
-    title: "Two Deer",
-    category: "painting",
+    title: "Tired Dissonance",
+    category: "mixed",
     aspect: "16/10",
     images: [img("two-deer", 4030, 2955, "Painting of an orange deer and a blue deer touching noses, antlers entwined")],
     sourceFile: "two deer.jpg",
@@ -116,7 +119,7 @@ export const works: Work[] = [
   },
   {
     id: "lambs",
-    title: "Lambs",
+    title: "Two Headed Lamb",
     category: "mixed",
     aspect: "1/1",
     images: [
@@ -128,7 +131,7 @@ export const works: Work[] = [
   {
     id: "lamb-head",
     title: "Lamb Head",
-    category: "mixed",
+    category: "set",
     aspect: "1/1",
     images: [img("lamb-head", 5712, 4284, "Sculpted lamb head made of woven grey and black paper strips")],
     sourceFile: "Lamb Head.jpeg",
@@ -136,7 +139,7 @@ export const works: Work[] = [
   {
     id: "lamby",
     title: "Lamby",
-    category: "mixed",
+    category: "painting",
     aspect: "16/10",
     images: [img("lamby", 2474, 1250, "Two framed illustrations of a lamb, one pale blue and one orange")],
     sourceFile: "lamby.jpg",
@@ -159,7 +162,7 @@ export const works: Work[] = [
   },
   {
     id: "loi7",
-    title: "LOI7",
+    title: "Restrained Balance",
     category: "mixed",
     aspect: "16/10",
     images: [img("loi7", 2602, 1007, "A snarling wolf head emerging from flames toward a human hand")],
@@ -167,7 +170,7 @@ export const works: Work[] = [
   },
   {
     id: "portrait-study-i",
-    title: "Portrait Study I",
+    title: "In Circles",
     category: "mixed",
     aspect: "4/5",
     images: [img("img-0977", 1080, 1620, "Long-exposure portrait of a woman with a motion-blurred hand")],
@@ -184,7 +187,8 @@ export const works: Work[] = [
   // ---- Video: these look like lighting / stage design for live concerts. GUESS.
   {
     id: "billie-eilish-set",
-    title: "Billie Eilish Set",
+    title: "L’Amour De Ma Vie",
+    medium: "Lighting Design",
     category: "video",
     aspect: "16/10",
     images: [],
@@ -194,6 +198,7 @@ export const works: Work[] = [
   {
     id: "furious-set",
     title: "Furious",
+    medium: "Lighting Design",
     category: "video",
     aspect: "16/10",
     images: [],
@@ -202,7 +207,8 @@ export const works: Work[] = [
   },
   {
     id: "concert-silhouettes",
-    title: "Silhouettes",
+    title: "On a Clear Day",
+    medium: "Lighting Design",
     category: "video",
     aspect: "16/10",
     images: [],
@@ -211,7 +217,8 @@ export const works: Work[] = [
   },
   {
     id: "mannequins",
-    title: "Mannequins",
+    title: "Teddy Picker",
+    medium: "Lighting Design",
     category: "video",
     aspect: "16/10",
     images: [],

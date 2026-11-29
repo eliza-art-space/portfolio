@@ -31,8 +31,7 @@ export function Hero() {
               {...fade(0.08)}
               className="display mt-8 text-[clamp(2.75rem,7vw,7.5rem)]"
             >
-              <span className="block">{site.headline[0]}</span>
-              <span className="block italic">{site.headline[1]}</span>
+              {site.headline}
             </motion.h1>
           </div>
           <motion.div {...fade(0.16)} className="mt-12 border-t border-hairline pt-6 md:mt-16">

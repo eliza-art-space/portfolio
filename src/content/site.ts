@@ -1,5 +1,5 @@
 /**
- * Site-wide copy. Site-wide copy: name, headline and bio.
+ * Site-wide copy: name, headline and bio.
  */
 
 export const site = {
@@ -7,8 +7,7 @@ export const site = {
   role: "Production designer & artist",
   description:
     "Portfolio of Eliza Herman: set models, props, lighting, painting and mixed media for the stage.",
-  // PLACEHOLDER: hero headline, two lines. Edit to Eliza's own voice.
-  headline: ["Worlds for the stage,", "in card, paint & light."] as const,
+  headline: "Eliza Herman's Portfolio",
   linkedin: "https://www.linkedin.com/in/eliza-herman-b961b1364/",
 };
 
